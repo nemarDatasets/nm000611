@@ -1,0 +1,221 @@
+{
+    "onset": {
+        "Description": "Onset of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding task data file.",
+        "Units": "s"
+    },
+    "duration": {
+        "Description": "Duration of the event, measured from the onset of the event.",
+        "Units": "s"
+    },
+    "trial_type": {
+        "LongName": "Event category",
+        "Description": "Indicator of type of task action that occurs at the marked time.",
+        "Levels": {
+            "ieeg_start": "Start event for iEEG data",
+            "ieeg_sync": "Sync event for iEEG data",
+            "session_start": "Start of the session",
+            "session_stop": "End of the session",
+            "town_learning_start": "Start of the town learning phase",
+            "town_learning_stop": "End of the town learning phase",
+            "trial_start": "Start of a trial",
+            "trial_stop": "End of a trial",
+            "pointing_start": "Start of a pointing phase",
+            "pointing_stop": "End of a pointing phase",
+            "deliveries_start": "Start of a deliveries phase",
+            "deliveries_stop": "End of a deliveries phase",
+            "delivery_start": "Start of a specific delivery in the deliveries phase",
+            "delivery_stop": "End of a specific delivery in the deliveries phase",
+            "player_position": "Player position in the game world",
+            "encoding_word_start": "Start of the item encoding audio presentation",
+            "encoding_word_stop": "End of the item encoding audio presentation",
+            "fixation_start": "Start of a fixation period",
+            "fixation_stop": "End of a fixation period",
+            "high_beep": "High beep sound played",
+            "low_beep": "Low beep sound played",
+            "fr_start": "Start of a free recall period",
+            "fr_stop": "End of a free recall period",
+            "fr_rec_word": "Word recalled during free recall",
+            "efr_mark": "Marker saying the person reflected on their last recalled item and indicated if they thought their recall was correct or incorrect",
+            "key_pressed": "Key pressed by the player"
+        }
+    },
+    "trial_num": {
+        "LongName": "Trial number",
+        "Description": "Trial number of the event, starting from 0."
+    },
+    "practice": {
+        "Description": "Indicator of whether the event is part of a practice trial."
+    },
+    "item": {
+        "LongName": "Item name",
+        "Description": "Item was presented or recalled. If the item is '<>' that means it is vocalization like 'um' instead of a real word."
+    },
+    "item_num": {
+        "Description": "The number of the item in the wordlist, starting from 0."
+    },
+    "serial_position": {
+        "Description": "The encoding serial position of the item in the trial."
+    },
+    "stim_condition": {
+        "Description": "Whether there was stimulation during this event. In the case of 'trial_start', it indicates if stimulation happened during that trial. In the case of 'encoding_word', it indicates if stimulation happened during the item presentation."
+    },
+    "player_position": {
+        "Description": "Position of the player in the game world at the time of the event. [forward-backward +forward, left-right +right, up-down +up]",
+        "Delimiter": ","
+    },
+    "player_rotation": {
+        "Description": "Rotation of the player in the game world at the time of the event. [roll +right, pitch +up, yaw +right]",
+        "Delimiter": ","
+    },
+    "store": {
+        "LongName": "Store name",
+        "Description": "Store of importance for the event. For example, the store they are trying to point at or the store they are at when an item is encoded."
+    },
+    "store_position": {
+        "Description": "Position of the store referenced in the 'store' field for this event. [forward-backward +forward, left-right +right, up-down +up]",
+        "Delimiter": ","
+    },
+    "submitted_pointing_dir": {
+        "Description": "Direction in radians away from their current direction that the player pointed .",
+        "Units": "rad"
+    },
+    "correct_pointing_dir": {
+        "Description": "Direction in radians away from their current direction that the player should have pointed at.",
+        "Units": "rad"
+    },
+    "efr_mark": {
+        "LongName": "Externalized Free Recall Marker",
+        "Description": "Indication whether a recalled word was thought to be correct or incorrect."
+    },
+    "key_pressed": {
+        "LongName": "Key pressed",
+        "Description": "Player pressed a key."
+    },
+    "versions": {
+        "Experiment version": "EFRCourierOpenLoop_v6.1.1",
+        "Logfile version": "2.0.0",
+        "UnityEPL version": "1.0"
+    },
+    "experiment_config": {
+        "counterBalanceCorrectIncorrectButton": false,
+        "deliveriesPerPracticeTrial": 9,
+        "deliveriesPerTrial": 13,
+        "distThreshold": 55,
+        "distTrigger": true,
+        "doCuedRecall": false,
+        "doFinalRecall": false,
+        "doReject": false,
+        "ecrEnabled": true,
+        "efrEnabled": true,
+        "lessDeliveries": false,
+        "lessTrials": false,
+        "newEfrKeypressPractices": 20,
+        "noSyncbox": true,
+        "singleStickController": true,
+        "skipIntros": false,
+        "skipNewEfrKeypressCheck": false,
+        "skipNewEfrKeypressPractice": true,
+        "skipTownLearning": false,
+        "timeDelay": 60,
+        "timeTrigger": true,
+        "trialsPerSession": 5,
+        "trialsPerSessionDoubleTownLearning": 3,
+        "trialsPerSessionSingleTownLearning": 4,
+        "twoBtnEcrEnabled": false,
+        "twoBtnEfrEnabled": false
+    },
+    "system_config": {
+        "EFRCourier": true,
+        "NICLSCourier": false,
+        "ValueCourier": false,
+        "elememOn": true,
+        "elememServerIP": "192.168.215.1",
+        "elememServerPort": 8889,
+        "eventsPerFrame": 5,
+        "frameRate": 300,
+        "freiburgSyncboxOn": false,
+        "freiburgSyncboxPort": 8903,
+        "ip": "192.168.215.1",
+        "isTest": false,
+        "launcherScene": "Startup",
+        "niclServerIP": "127.0.0.1",
+        "niclServerPort": 8889,
+        "port": 8889,
+        "syncBoxTestLength": 5000,
+        "vSync": 1
+    },
+    "store_mappings": {
+        "bakery": "toy store",
+        "bakery position X": -9.09,
+        "bakery position Y": 0,
+        "bakery position Z": 17.86,
+        "barber shop position X": 35.06,
+        "barber shop position Y": 0,
+        "barber shop position Z": 26.66,
+        "barber_shop": "grocery store",
+        "bike shop position X": 14.49,
+        "bike shop position Y": 2.27,
+        "bike shop position Z": -33.74,
+        "bike_shop": "gym",
+        "cafe": "pizzeria",
+        "cafe position X": -29.57,
+        "cafe position Y": 1.8900000000000001,
+        "cafe position Z": -37.24,
+        "clothing store position X": -3.07,
+        "clothing store position Y": 0,
+        "clothing store position Z": -58.51,
+        "clothing_store": "bike shop",
+        "craft shop position X": -38.95,
+        "craft shop position Y": 0,
+        "craft shop position Z": -61.87,
+        "craft_shop": "jewelry store",
+        "dentist": "music store",
+        "dentist position X": 36.74,
+        "dentist position Y": -1.9100000000000001,
+        "dentist position Z": 59.06,
+        "florist": "barber shop",
+        "florist position X": 35.4,
+        "florist position Y": 0,
+        "florist position Z": -33.11,
+        "grocery store position X": 14.55,
+        "grocery store position Y": -0.04,
+        "grocery store position Z": -58.79,
+        "grocery_store": "florist",
+        "gym": "bakery",
+        "gym position X": 32.2,
+        "gym position Y": 0.33,
+        "gym position Z": -60.9,
+        "hardware store position X": -31.82,
+        "hardware store position Y": 4.7,
+        "hardware store position Z": 55.71,
+        "hardware_store": "pharmacy",
+        "jewelry store position X": 26.49,
+        "jewelry store position Y": 0.58,
+        "jewelry store position Z": 16.95,
+        "jewelry_store": "cafe",
+        "music store position X": 59.29,
+        "music store position Y": 4.65,
+        "music store position Z": -9.16,
+        "music_store": "dentist",
+        "pet store position X": 58.31,
+        "pet store position Y": 4.05,
+        "pet store position Z": 27.93,
+        "pet_store": "hardware store",
+        "pharmacy": "craft shop",
+        "pharmacy position X": -14.25,
+        "pharmacy position Y": 0,
+        "pharmacy position Z": -12.89,
+        "pizzeria": "pet store",
+        "pizzeria position X": 62.34,
+        "pizzeria position Y": 0,
+        "pizzeria position Z": -33.51,
+        "toy store position X": -60,
+        "toy store position Y": 0,
+        "toy store position Z": -11.5,
+        "toy_store": "clothing store"
+    },
+    "bidscreation": {
+        "version": "1.1.2",
+        "commit": "bf83002c4c9c498e17b82871bdce224d0aed0d16"
+    }
+}

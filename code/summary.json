@@ -1,0 +1,11 @@
+{
+  "rt_all": true,
+  "hours_report": 0.8886111111111111,
+  "n_subjects": 1,
+  "n_runs": 2,
+  "recording_types": [
+    "continuous"
+  ],
+  "source_draft": "INSPECT-104 draft osf_8yxde",
+  "staged_by": "harness/dep1024d_stage.py"
+}

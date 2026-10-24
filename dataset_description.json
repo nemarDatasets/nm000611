@@ -1,0 +1,32 @@
+{
+  "Name": "iEEG session QC example: one stereo-EEG free-recall session with open-loop stimulation (sub-M1025, OSF 8yxde)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "No licence stated by the source; private copy, not for redistribution",
+  "Authors": [
+    "Shiqi Qiu"
+  ],
+  "HowToAcknowledge": "Cite the OSF project 8yxde (iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments).",
+  "ReferencesAndLinks": [
+    "https://osf.io/8yxde/"
+  ],
+  "EthicsApprovals": [
+    "n/a (not stated in the release)"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/8yxde/"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "harness/insp104/convert104.py",
+      "Description": "harness/insp104/convert104.py (INSPECT-104 review, October 2026); packaged as a private NEMAR copy by harness/dep1024d_stage.py; BrainVision float32 (EDF for OSF 8yxde)"
+    }
+  ],
+  "Keywords": [
+    "stereo-EEG",
+    "free recall",
+    "electrical stimulation"
+  ]
+}

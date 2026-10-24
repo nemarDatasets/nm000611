@@ -1,0 +1,58 @@
+{
+    "onset": {
+        "Description": "Onset of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding task data file.",
+        "Units": "s"
+    },
+    "duration": {
+        "Description": "Duration of the event, measured from the onset of the event.",
+        "Units": "s"
+    },
+    "trial_type": {
+        "LongName": "Event category",
+        "Description": "Indicator of type of task action that occurs at the marked time.",
+        "Levels": {
+            "ieeg_start": "Start event for iEEG data",
+            "ieeg_sync": "Sync event for iEEG data",
+            "task_connected": "Behavioural task connected to Elemem",
+            "task_configured": "Behavioural task configured Elemem",
+            "stimming": "Onset of electrical stimulation",
+            "stim_select": "Change electrical stimulation parameters"
+        }
+    },
+    "trial_num": {
+        "Description": "Trial number of the event, starting from 0."
+    },
+    "practice": {
+        "Description": "Indicator of whether the event is part of a practice trial."
+    },
+    "stim_tag": {
+        "Description": "Tag of the electrical stimulation, used to identify the type of stimulation applied."
+    },
+    "amplitude": {
+        "Description": "Amplitude of the electrical stimulation.",
+        "Units": "\u03bcV"
+    },
+    "burst_fraction": {
+        "Description": "Fraction of the stimulation time during each burst of electrical stimulation, if applicable."
+    },
+    "burst_slow_frequency": {
+        "Description": "The slower frequency of bursts of the electrical stimulation, if applicable.",
+        "Units": "Hz"
+    },
+    "electrode_neg": {
+        "Description": "Negative electrode used for the electrical stimulation.",
+        "LongName": "Negative electrode"
+    },
+    "electrode_pos": {
+        "Description": "Positive electrode used for the electrical stimulation.",
+        "LongName": "Positive electrode"
+    },
+    "frequency": {
+        "Description": "Frequency of the electrical stimulation.",
+        "Units": "Hz"
+    },
+    "bidscreation": {
+        "version": "1.1.2",
+        "commit": "bf83002c4c9c498e17b82871bdce224d0aed0d16"
+    }
+}

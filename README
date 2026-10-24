@@ -1,0 +1,23 @@
+# One iEEG session from OSF 8yxde (quality-control report example)
+
+Source: https://osf.io/8yxde/ ("iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and
+Cognitive Experiments"), file Example_data_M1025_ses-0.zip. It is a complete BIDS-like session, not a toy: sub-M1025 ses-0,
+task EfrCourierOpenLoop (virtual-town delivery and free recall with open-loop electrical stimulation at encoding), Blackrock,
+1000 Hz, 3199 s; monopolar (199 contacts, mastoid reference) and bipolar (175 pairs) EDF, events with stimulation parameters.
+
+Changes: EDF headers anonymised (patient field X X X X, recording field 'Startdate X X X X', startdate 01.01.85 and start
+time 00.00.00 per the EDF+ anonymisation convention; data records byte-identical, sha256 checked); electrodes.tsv with n/a
+coordinates (contacts of the monopolar montage); source channels.json kept (they define lead / lead1 / lead2);
+channel type MISC -> SEEG (the source ieeg.json counts all 199 channels as SEEG); EEGReference -> iEEGReference; the session
+events.tsv is given for each acq; behavioural events kept in sourcedata/osf/beh/; .ipynb_checkpoints dropped.
+The OSF node has no licence: reuse terms must be confirmed with the authors before any release.
+
+## Private NEMAR copy
+Private NEMAR copy of OSF project 8yxde (file Example_data_M1025_ses-0.zip): https://osf.io/8yxde/. Do not publish.
+Licence: No licence stated by the source; private copy, not for redistribution.
+The OSF project states no licence. Bruno Aristimunha decided in October 2026 that a private copy needs no licence. This copy must not be published or redistributed unless the authors grant permission.
+Dates in `code/` and `sourcedata/` text (archive record publication/modification stamps, converter run stamp; not recording dates) have the day set to 01, like every other date in this dataset.
+
+## Who may use the data
+Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
+(https://osf.io/8yxde/).

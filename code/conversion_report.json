@@ -1,0 +1,43 @@
+{
+  "slug": "osf_8yxde",
+  "n_runs": 2,
+  "hours": 0.8886111111111111,
+  "n_subjects": 1,
+  "roundtrip_all_ok": true,
+  "runs": [
+    {
+      "sub": "M1025",
+      "ses": "0",
+      "task": "EfrCourierOpenLoop",
+      "run": null,
+      "file": "acq-monopolar",
+      "n_channels": 199,
+      "n_samples": 3199000,
+      "sfreq": 1000.0,
+      "duration_s": 3199.0,
+      "types": {
+        "SEEG": 199
+      },
+      "roundtrip_max_rel_err": 0.0,
+      "roundtrip_ok": true,
+      "note": "EDF copied byte-identical after the 256-byte header (sha256 of data region checked)"
+    },
+    {
+      "sub": "M1025",
+      "ses": "0",
+      "task": "EfrCourierOpenLoop",
+      "run": null,
+      "file": "acq-bipolar",
+      "n_channels": 175,
+      "n_samples": 3199000,
+      "sfreq": 1000.0,
+      "duration_s": 0.0,
+      "types": {
+        "SEEG": 175
+      },
+      "roundtrip_max_rel_err": 0.0,
+      "roundtrip_ok": true,
+      "note": "EDF copied byte-identical after the 256-byte header (sha256 of data region checked)"
+    }
+  ]
+}
