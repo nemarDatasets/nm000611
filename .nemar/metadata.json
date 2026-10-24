@@ -1,0 +1,59 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Shiqi Qiu": {}
+  },
+  "title": "iEEG session QC example: one stereo-EEG free-recall session with open-loop stimulation (sub-M1025, OSF 8yxde)",
+  "license": "No licence stated by the source; private copy, not for redistribution",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000611",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000611",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "sizes": [
+    "2.23 GB (3 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".py",
+    ".tsv"
+  ],
+  "description": "A single stereo-EEG (sEEG) session from one participant (sub-M1025, ses-0), drawn from an OSF project on automated quality-control reports for intracranial recordings, stimulation, and cognitive experiments. The session contains a virtual-town delivery and free-recall task with open-loop electrical stimulation at encoding. It was recorded at 1000 Hz for 3199 s, with monopolar (199 contacts) and bipolar (175 pairs) montages and event files that include the stimulation parameters.",
+  "methods_description": "Recorded with a Blackrock system at 1000 Hz for 3199 s during the EfrCourierOpenLoop task (virtual-town delivery and free recall with open-loop electrical stimulation at encoding). Data are provided as monopolar (199 contacts, mastoid reference) and bipolar (175 pairs) EDF files, with events annotated with stimulation parameters. EDF headers were anonymised and channel types set to SEEG.",
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "free recall"
+    },
+    {
+      "term": "electrical stimulation"
+    },
+    {
+      "term": "quality control"
+    },
+    {
+      "term": "open-loop stimulation"
+    }
+  ],
+  "source_hash": "f9b10f68330e261f779dc85b5c333fcd151ffa91a07e62fe3c729d00b94bd409"
+}
