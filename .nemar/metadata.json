@@ -1,46 +1,27 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "authors": {
-    "Shiqi Qiu": {}
-  },
+  "pipeline_stage": "enriched",
   "title": "iEEG session QC example: one stereo-EEG free-recall session with open-loop stimulation (sub-M1025, OSF 8yxde)",
+  "description": "A single stereo-EEG session (sub-M1025, ses-0) from an intracranial EEG quality-control example project (OSF 8yxde). The participant performed a virtual-town delivery and free-recall task with open-loop electrical stimulation at encoding. The session was recorded at 1000 Hz for about 3199 s and includes monopolar (199 contacts, mastoid reference) and bipolar (175 pairs) montages, with events carrying stimulation parameters. It illustrates automated session-level quality-control reporting for brain recordings, stimulation, and cognitive experiments.",
+  "methods_description": "Intracranial recordings were acquired with a Blackrock system at 1000 Hz for 3199 s. Data include 199 monopolar contacts referenced to the mastoid and 175 bipolar pairs, stored as EDF with events carrying stimulation parameters. Task EfrCourierOpenLoop combined virtual-town delivery, free recall, and open-loop electrical stimulation during encoding. EDF headers were anonymised and channel types set to SEEG during packaging; the .py files are conversion/packaging code, not data.",
   "license": "No licence stated by the source; private copy, not for redistribution",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000611",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000611",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
+  "authors": {
+    "Shiqi Qiu": {
+      "orcid": "0009-0005-9039-3067",
+      "affiliations": [
+        {
+          "name": "Farber Institute for Neuroscience, Department of Neurology, Thomas Jefferson University, 1015 Walnut Street, Suite 709, Philadelphia, PA, 19107, USA"
+        }
+      ]
     }
-  ],
-  "sizes": [
-    "2.23 GB (3 files)"
-  ],
-  "formats": [
-    ".edf",
-    ".json",
-    ".py",
-    ".tsv"
-  ],
-  "description": "A single stereo-EEG (sEEG) session from one participant (sub-M1025, ses-0), drawn from an OSF project on automated quality-control reports for intracranial recordings, stimulation, and cognitive experiments. The session contains a virtual-town delivery and free-recall task with open-loop electrical stimulation at encoding. It was recorded at 1000 Hz for 3199 s, with monopolar (199 contacts) and bipolar (175 pairs) montages and event files that include the stimulation parameters.",
-  "methods_description": "Recorded with a Blackrock system at 1000 Hz for 3199 s during the EfrCourierOpenLoop task (virtual-town delivery and free recall with open-loop electrical stimulation at encoding). Data are provided as monopolar (199 contacts, mastoid reference) and bipolar (175 pairs) EDF files, with events annotated with stimulation parameters. EDF headers were anonymised and channel types set to SEEG.",
+  },
   "keywords": [
     {
-      "term": "stereo-EEG"
+      "term": "iEEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "stereo-EEG"
     },
     {
       "term": "free recall"
@@ -52,8 +33,40 @@
       "term": "quality control"
     },
     {
-      "term": "open-loop stimulation"
+      "term": "intracranial electrophysiology"
     }
   ],
-  "source_hash": "f9b10f68330e261f779dc85b5c333fcd151ffa91a07e62fe3c729d00b94bd409"
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000611",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000611",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.64898/2026.08.06.743130",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "2.23 GB (3 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".md",
+    ".py",
+    ".tsv"
+  ],
+  "source_hash": "ac64c8a23f73f6f8fcd9c3f3b1ddfc2ea4a83ef54a3b1494881db2c5cbf9e877"
 }
