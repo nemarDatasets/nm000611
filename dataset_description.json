@@ -8,10 +8,11 @@
   ],
   "HowToAcknowledge": "Cite the OSF project 8yxde (iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments).",
   "ReferencesAndLinks": [
-    "https://osf.io/8yxde/"
+    "https://osf.io/8yxde/",
+    "https://doi.org/10.64898/2026.08.06.743130"
   ],
   "EthicsApprovals": [
-    "n/a (not stated in the release)"
+    "We illustrate the framework using de-identified intracranial EEG data collected under an experimental protocol approved by the Thomas Jefferson University Institutional Review Board (IRB #2023-2484). (Source: doi:10.64898/2026.08.06.743130)"
   ],
   "SourceDatasets": [
     {
@@ -28,5 +29,6 @@
     "stereo-EEG",
     "free recall",
     "electrical stimulation"
-  ]
+  ],
+  "Version": "1.0.1"
 }
