@@ -1,4 +1,4 @@
-# One iEEG session from OSF 8yxde (quality-control report example)
+# iEEG session QC example: one stereo-EEG free-recall session with open-loop stimulation (sub-M1025, OSF 8yxde)
 
 Source: https://osf.io/8yxde/ ("iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and
 Cognitive Experiments"), file Example_data_M1025_ses-0.zip. It is a complete BIDS-like session, not a toy: sub-M1025 ses-0,
@@ -14,7 +14,7 @@ The OSF node has no licence: reuse terms must be confirmed with the authors befo
 
 ## Private NEMAR copy
 Private NEMAR copy of OSF project 8yxde (file Example_data_M1025_ses-0.zip): https://osf.io/8yxde/. Do not publish.
-Licence: No licence stated by the source; private copy, not for redistribution.
+Licence: CC-BY-NC-4.0.
 The OSF project states no licence. Bruno Aristimunha decided in October 2026 that a private copy needs no licence. This copy must not be published or redistributed unless the authors grant permission.
 Dates in `code/` and `sourcedata/` text (archive record publication/modification stamps, converter run stamp; not recording dates) have the day set to 01, like every other date in this dataset.
 

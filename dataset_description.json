@@ -2,7 +2,7 @@
   "Name": "iEEG session QC example: one stereo-EEG free-recall session with open-loop stimulation (sub-M1025, OSF 8yxde)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "License": "No licence stated by the source; private copy, not for redistribution",
+  "License": "CC-BY-NC-4.0",
   "Authors": [
     "Shiqi Qiu"
   ],
@@ -22,7 +22,7 @@
   "GeneratedBy": [
     {
       "Name": "harness/insp104/convert104.py",
-      "Description": "harness/insp104/convert104.py (INSPECT-104 review, October 2026); packaged as a private NEMAR copy by harness/dep1024d_stage.py; BrainVision float32 (EDF for OSF 8yxde)"
+      "Description": "harness/insp104/convert104.py (INSPECT-104 review, October 2026); packaged as a NEMAR copy by harness/dep1024d_stage.py; BrainVision float32 (EDF for OSF 8yxde)"
     }
   ],
   "Keywords": [
@@ -30,5 +30,5 @@
     "free recall",
     "electrical stimulation"
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }

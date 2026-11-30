@@ -1,3 +1,8 @@
+1.0.2 2026-11-30
+  - License set to CC-BY-NC-4.0: the authors granted CC-BY-NC-4.0 for this NEMAR release on 2026-11-30 (reply to baristimunha@ucsd.edu and support@nemar.org) and updated the OSF record (osf.io/8yxde) to that licence (verified through the OSF API on 2026-11-30).
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-11-25
   - Pre-populated verified verbatim primary-paper EthicsApprovals (doi:10.64898/2026.08.06.743130) while awaiting author data-licence confirmation (deposit remains private).
 
