@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "iEEG session QC example: one stereo-EEG free-recall session with open-loop stimulation (sub-M1025, OSF 8yxde)",
-  "description": "A single stereo-EEG session (sub-M1025, ses-0) from an intracranial EEG quality-control example project (OSF 8yxde). The participant performed a virtual-town delivery and free-recall task with open-loop electrical stimulation at encoding. The session was recorded at 1000 Hz for about 3199 s and includes monopolar (199 contacts, mastoid reference) and bipolar (175 pairs) montages, with events carrying stimulation parameters. It illustrates automated session-level quality-control reporting for brain recordings, stimulation, and cognitive experiments.",
-  "methods_description": "Intracranial recordings were acquired with a Blackrock system at 1000 Hz for 3199 s. Data include 199 monopolar contacts referenced to the mastoid and 175 bipolar pairs, stored as EDF with events carrying stimulation parameters. Task EfrCourierOpenLoop combined virtual-town delivery, free recall, and open-loop electrical stimulation during encoding. EDF headers were anonymised and channel types set to SEEG during packaging; the .py files are conversion/packaging code, not data.",
-  "license": "No licence stated by the source; private copy, not for redistribution",
+  "description": "An example stereo-EEG session (sub-M1025, ses-0) from a free-recall experiment with open-loop electrical stimulation at encoding, used to illustrate an automated session quality-control framework for intracranial recordings. The session includes a virtual-town delivery and free recall task, recorded with a Blackrock system at 1000 Hz for about 3199 s. Monopolar and bipolar EDF data are provided along with events containing stimulation parameters.",
+  "methods_description": "Stereo-EEG recorded with a Blackrock system at 1000 Hz for 3199 s during the EfrCourierOpenLoop task (virtual-town delivery and free recall with open-loop stimulation at encoding). Monopolar (199 contacts, mastoid reference) and bipolar (175 pairs) EDF files were provided. EDF headers were anonymised.",
+  "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
     "Shiqi Qiu": {
@@ -18,7 +18,7 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "stereo-EEG"
@@ -33,7 +33,7 @@
       "term": "quality control"
     },
     {
-      "term": "intracranial electrophysiology"
+      "term": "memory"
     }
   ],
   "related_identifiers": [
@@ -66,7 +66,8 @@
     ".json",
     ".md",
     ".py",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "ac64c8a23f73f6f8fcd9c3f3b1ddfc2ea4a83ef54a3b1494881db2c5cbf9e877"
+  "source_hash": "c472be41fad1cd1138bbd4119c57074fe5b1188ff980d9a0d0d805d77713d6ea"
 }
