@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iEEG session QC example: one stereo-EEG free-recall session with open-loop stimulation (sub-M1025, OSF 8yxde)",
-  "description": "An example stereo-EEG session (sub-M1025, ses-0) from a free-recall experiment with open-loop electrical stimulation at encoding, used to illustrate an automated session quality-control framework for intracranial recordings. The session includes a virtual-town delivery and free recall task, recorded with a Blackrock system at 1000 Hz for about 3199 s. Monopolar and bipolar EDF data are provided along with events containing stimulation parameters.",
-  "methods_description": "Stereo-EEG recorded with a Blackrock system at 1000 Hz for 3199 s during the EfrCourierOpenLoop task (virtual-town delivery and free recall with open-loop stimulation at encoding). Monopolar (199 contacts, mastoid reference) and bipolar (175 pairs) EDF files were provided. EDF headers were anonymised.",
+  "description": "An example intracranial EEG session from a single participant (sub-M1025, ses-0) performing a virtual-town delivery and free-recall task with open-loop electrical stimulation during encoding. The session was recorded with stereo-EEG at 1000 Hz for about 3199 s and is provided in both monopolar (199 contacts) and bipolar (175 pairs) montages, with events containing stimulation parameters. It was derived from the OSF project on automated session quality control for brain recordings, stimulation, and cognitive experiments.",
+  "methods_description": "Stereo-EEG was recorded with a Blackrock system at 1000 Hz for 3199 s during the EfrCourierOpenLoop task, a virtual-town delivery and free-recall paradigm with open-loop electrical stimulation at encoding. Data are provided in EDF format with monopolar (mastoid reference) and bipolar montages. EDF headers were anonymised and channel types were set to SEEG.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,9 @@
       "term": "quality control"
     },
     {
-      "term": "memory"
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
     }
   ],
   "related_identifiers": [
@@ -69,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c472be41fad1cd1138bbd4119c57074fe5b1188ff980d9a0d0d805d77713d6ea"
+  "source_hash": "4fc4838cdf3d9ee5c6c8d33f9a069c561094e9f6d08cb9a3418b198f84dcc9a4"
 }
