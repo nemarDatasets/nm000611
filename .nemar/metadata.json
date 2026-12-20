@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments (single-session example) (osf:8yxde)",
-  "description": "A single-session example of intracranial EEG (stereo-EEG) data from one participant, provided to illustrate an automated quality-control reporting framework for brain recordings, electrical stimulation, and cognitive experiments. The session includes a virtual-town delivery and free recall task with open-loop electrical stimulation at encoding, recorded with a Blackrock system at 1000 Hz. Monopolar and bipolar EDF recordings are provided with events containing stimulation parameters.",
-  "methods_description": "Intracranial EEG recorded with a Blackrock system at 1000 Hz for 3199 s during the EfrCourierOpenLoop task (virtual-town delivery and free recall with open-loop electrical stimulation at encoding). Data comprise 199 monopolar contacts referenced to the mastoid and 175 bipolar pairs, stored as EDF with events including stimulation parameters. EDF headers were anonymised.",
+  "pipeline_stage": "enriched",
+  "title": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments (single-session example)",
+  "description": "A single-session example of intracranial stereo-EEG (SEEG) data from one participant, accompanying an automated session quality-control framework for iEEG recordings, electrical stimulation, and cognitive experiments. It contains two continuous recordings (monopolar and bipolar montages) acquired during an externalized free recall task in a virtual-town delivery paradigm with open-loop stimulation at encoding.",
+  "methods_description": "SEEG was recorded on a Blackrock system at 1000 Hz for about 3199 s during the Externalized Free Recall Courier task with open-loop electrical stimulation at encoding. The monopolar recording has 199 contacts (mastoid reference) and the bipolar recording has 175 pairs. EDF headers were anonymized and the data records are byte-identical to the source.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,9 @@
       "term": "quality control"
     },
     {
-      "term": "memory"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -50,7 +52,7 @@
     {
       "identifier": "10.64898/2026.08.06.743130",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -65,8 +67,9 @@
     ".edf",
     ".json",
     ".md",
+    ".py",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bd99ed4b757f92da2489603a7a74e457e037856a5f0dfc8adce2ff582f9e2f46"
+  "source_hash": "20403d2afce871b038687240ec1581f5af167bf105be9d45b836d6d0e59e1086"
 }
