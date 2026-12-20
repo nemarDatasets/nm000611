@@ -1,0 +1,10 @@
+{
+  "rt_all": true,
+  "hours_report": 0.8886111111111111,
+  "n_subjects": 1,
+  "n_runs": 2,
+  "recording_types": [
+    "continuous"
+  ],
+  "converter": "code/convert_osf_8yxde.py"
+}

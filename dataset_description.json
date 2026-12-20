@@ -1,5 +1,5 @@
 {
-  "Name": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments (single-session example) (osf:8yxde)",
+  "Name": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments (single-session example)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
@@ -25,5 +25,11 @@
     "free recall",
     "electrical stimulation"
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5",
+  "GeneratedBy": [
+    {
+      "Name": "code/convert_osf_8yxde.py",
+      "Description": "BIDS iEEG conversion of the OSF 8yxde example session (EDF headers anonymized, data records byte-identical)."
+    }
+  ]
 }

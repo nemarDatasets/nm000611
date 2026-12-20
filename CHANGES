@@ -1,3 +1,8 @@
+1.0.5 2026-12-20
+  - Restored code/ and sourcedata/osf/ files in place; replaced cluster paths in code/ with <PATH_TO_DATA>, renamed worker-tagged helper modules to neutral names, and updated GeneratedBy to point to code/convert_osf_8yxde.py.
+  - Set Name to the exact OSF source title with "(single-session example)" qualifier and matched README.md H1; added File layout section and official CC-BY-NC-4.0 LICENSE file; added species definition to participants.json.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-12-20
   - Name restored to the OSF source title with a short single-session qualifier (external review feedback); README title matches Name; participant code kept out of the public title.
   - Removed legacy conversion scripts (code/) and GeneratedBy entry, and removed OSF record/checksum provenance dumps from sourcedata/. No data file changed.

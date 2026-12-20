@@ -1,5 +1,8 @@
 {
   "participant_id": {
-    "Description": "subject code of the release"
+    "Description": "Coded participant identifier from the source release."
+  },
+  "species": {
+    "Description": "Taxonomic species of the participant."
   }
 }
