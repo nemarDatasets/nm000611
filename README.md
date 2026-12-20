@@ -1,4 +1,4 @@
-# iEEG session QC example: one stereo-EEG free-recall session with open-loop stimulation (sub-M1025, OSF 8yxde)
+# iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments (single-session example) (osf:8yxde)
 
 Source: https://osf.io/8yxde/ ("iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and
 Cognitive Experiments"), file Example_data_M1025_ses-0.zip. It is a complete BIDS-like session, not a toy: sub-M1025 ses-0,
@@ -13,7 +13,6 @@ events.tsv is given for each acq; behavioural events kept in sourcedata/osf/beh/
 ## Licence and scope
 
 Licence: CC-BY-NC-4.0. The public OSF record for this dataset (OSF project 8yxde: https://osf.io/8yxde/) now lists CC BY-NC 4.0, matching dataset_description.json; the authors granted CC BY-NC 4.0 for this NEMAR release on 2026-11-30 and updated the OSF record accordingly. This conversion contains only the exact example data converted here: file Example_data_M1025_ses-0.zip (sub-M1025 ses-0, task EfrCourierOpenLoop), as described above.
-Dates in `code/` and `sourcedata/` text (archive record publication/modification stamps, converter run stamp; not recording dates) have the day set to 01, like every other date in this dataset.
 
 ## Who may use the data
 Use is governed by CC-BY-NC-4.0 (see Licence above). The source record is https://osf.io/8yxde/.
