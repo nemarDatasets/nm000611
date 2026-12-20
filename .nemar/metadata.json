@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments",
-  "description": "A single-session example intracranial EEG dataset from one participant, containing two continuous stereo-EEG recordings (monopolar and bipolar montages) acquired during an externalized free recall virtual-town delivery task with open-loop electrical stimulation at encoding. It illustrates an automated session-level quality control framework for brain recordings, stimulation, and cognitive experiments. Data are provided in BIDS format with anonymized EDF headers.",
-  "methods_description": "Continuous SEEG was recorded on a Blackrock system at 1000 Hz for about 3199 s during the EfrCourierOpenLoop task (virtual-town delivery and free recall with open-loop electrical stimulation at encoding). The monopolar recording has 199 contacts referenced to the mastoid, and the bipolar recording has 175 pairs. EDF headers were anonymized, and signal data records are byte-identical to the source.",
+  "description": "A single-session example intracranial EEG (stereo-EEG) dataset supporting an automated quality control framework for human intracranial electrophysiology. It contains one participant and two continuous SEEG recordings, monopolar and bipolar, acquired during an externalized free recall virtual-town delivery task with open-loop electrical stimulation at encoding. The data are provided in BIDS format with anonymized EDF headers and event files.",
+  "methods_description": "Continuous stereo-EEG was recorded on a Blackrock system at 1000 Hz for about 3199 s during the Externalized Free Recall Courier task, a virtual-town delivery and free recall paradigm with open-loop electrical stimulation at encoding. Two acquisitions are provided: monopolar (199 SEEG contacts, mastoid reference) and bipolar (175 pairs). EDF headers were anonymized, and signal data records are byte-identical to the source.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,16 +27,13 @@
       "term": "free recall"
     },
     {
-      "term": "Electric Stimulation",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004558"
+      "term": "electrical stimulation"
     },
     {
       "term": "quality control"
     },
     {
-      "term": "memory encoding"
+      "term": "memory"
     }
   ],
   "related_identifiers": [
@@ -69,8 +66,9 @@
     ".json",
     ".md",
     ".py",
+    ".pyc",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9ab84f786dc264823a75df636e654583b0122408a4bce2e3be6711746e6a2f78"
+  "source_hash": "0b8e626d435775cf99b08a5ad8176c5f3a279068f5b736cb29c6ed109830efb5"
 }
