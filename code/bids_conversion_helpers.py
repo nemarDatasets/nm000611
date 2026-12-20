@@ -10,21 +10,21 @@ sys.path.insert(0, HERE)
 from bids_io_helpers import wtsv, wjson, write_vhdr, sha256_file, add_electrodes_na  # noqa: F401,E402
 
 R = os.environ.get("R", "<PATH_TO_DATA>")
-OPEN500 = os.path.join(R, "work", "open500")
-WORKB = os.path.join(R, "work")
+SOURCE_ROOT = os.path.join(R, "source")
+WORK_ROOT = os.path.join(R, "bids_work")
 CH_COLS = ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "status_description", "description"]
 
 
 def src_dir(cid):
-    return os.path.join(OPEN500, cid)
+    return os.path.join(SOURCE_ROOT, cid)
 
 
 def out_dir(cid):
-    return os.path.join(WORKB, cid, "bids")
+    return os.path.join(WORK_ROOT, cid, "bids")
 
 
 def rep_dir(cid):
-    d = os.path.join(WORKB, cid, "reports"); os.makedirs(d, exist_ok=True); return d
+    d = os.path.join(WORK_ROOT, cid, "reports"); os.makedirs(d, exist_ok=True); return d
 
 
 def fresh_out(cid):
@@ -128,7 +128,7 @@ def edf_identifiers_safe(patient, recording):
     NOT include 'name' (unlike the generic free-text check), so a literal 'name' placeholder
     is flagged as an identifying name; and a digit/underscore code such as 'patient_2_3_17'
     can itself be mis-read as a day/month/year date by the scanner's date-candidate regex
-    (independent of whether the real birthdate slot is already anonymised). nm000472's header
+    (independent of whether the real birthdate slot is already anonymised). an earlier deposit's header
     had both: a 'patient_<n>_<n>_<n>'-style code (flagged as a birthdate pattern) and a literal
     'name' token (flagged as a name), while the actual birthdate slot was already a correctly
     anonymised '01-JAN-yyyy'; NEMAR's identifier screen still blocked the deposit

@@ -1,9 +1,9 @@
 # Configurable paths in `code/`
 
-All hardcoded environment paths in the conversion scripts have been replaced with the `<PATH_TO_DATA>` placeholder (configurable via the `R` environment variable).
+No absolute machine paths are shipped. Paths come from environment variables and default to the `<PATH_TO_DATA>` placeholder.
 
-| file | placeholder | what to use |
+| file | variable | what to set |
 |---|---|---|
-| `code/convert_osf_8yxde.py` | `<PATH_TO_DATA>` | local working directory containing the OSF 8yxde source archive |
-| `code/bids_conversion_helpers.py` | `<PATH_TO_DATA>` | local working directory (`$R`) |
-| `code/bids_io_helpers.py` | `<PATH_TO_DATA>` | local working directory (`$R`) |
+| `code/convert_osf_8yxde.py` | `RUN` (required) | per-run working directory; the OSF 8yxde archive must be extracted under `$RUN/osf_8yxde/x/` |
+| `code/bids_conversion_helpers.py` | `R` (default `<PATH_TO_DATA>`) | root of the local working tree (`source/` and `bids_work/` subfolders) |
+| `code/bids_io_helpers.py` | `R` (default `<PATH_TO_DATA>`) | root of the local working tree (not used for file access) |

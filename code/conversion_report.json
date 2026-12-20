@@ -31,7 +31,7 @@
       "n_channels": 175,
       "n_samples": 3199000,
       "sfreq": 1000.0,
-      "duration_s": 0.0,
+      "duration_s": 3199.0,
       "types": {
         "SEEG": 175
       },

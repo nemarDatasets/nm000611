@@ -1,6 +1,6 @@
 # Conversion code
 
-Conversion entry point: `code/convert_osf_8yxde.py`.
+Conversion entry point: `code/convert_osf_8yxde.py` (the `osf_8yxde` handler, which converts the OSF 8yxde example session).
 
 Helper modules shipped alongside the entry point:
 - `code/bids_conversion_helpers.py`: shared BIDS metadata and EDF header anonymization utilities imported by `code/convert_osf_8yxde.py`.

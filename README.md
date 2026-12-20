@@ -11,24 +11,41 @@ This release is a single-session example subset containing 1 participant (`sub-M
 ## Conversion notes
 
 - EDF headers were anonymized (`patient` field `X X X X`, `recording` field `Startdate X X X X`, start date `01.01.85`, start time `00.00.00` per the EDF+ anonymization convention; signal data records are byte-identical and SHA-256 verified).
-- `electrodes.tsv` lists the 199 monopolar contacts with `n/a` coordinates (coordinates are not included in the source release).
+- `sub-M1025_ses-0_space-Other_electrodes.tsv` lists the 199 monopolar contacts with `n/a` coordinates (coordinates are not included in the source release).
 - Source `channels.json` sidecars were retained (defining `lead`, `lead1`, and `lead2`); channel types were updated from `MISC` to `SEEG` matching the source `ieeg.json` counts, and `EEGReference` was updated to `iEEGReference`.
 - Session `events.tsv` is provided for each acquisition, and original behavioral event files are retained in `sourcedata/osf/beh/`.
 
 ## File layout
 
+Top level:
 - `dataset_description.json`: BIDS dataset metadata, source citation, license, and ethics approval.
 - `README.md`: dataset overview, conversion notes, and file layout.
 - `CHANGES`: release version history.
 - `LICENSE`: CC-BY-NC-4.0 license text.
 - `participants.tsv` / `participants.json`: participant table (1 participant).
 - `task-EfrCourierOpenLoop_events.json`: task event column definitions.
-- `sub-M1025/ses-0/ieeg/`: anonymized monopolar and bipolar SEEG EDF recordings, sidecars, channel tables, event tables, and electrode/coordsystem metadata.
-- `code/`: conversion scripts (`code/convert_osf_8yxde.py`, `code/bids_conversion_helpers.py`, `code/bids_io_helpers.py`) and conversion summaries.
-- `sourcedata/osf/`: source behavioral event files (`sourcedata/osf/beh/`) and OSF record metadata/checksums.
+- `.bidsignore`: excludes `sourcedata/` and `code/` from BIDS validation.
+- `.gitignore`: ignores `.nemar/`.
+- `.nemar/metadata.json`: NEMAR publication metadata.
+- `.github/workflows/`: repository CI workflows (`bids-validation.yml`, `pr-merge.yml`, `version-check.yml`).
+
+`sub-M1025/ses-0/`:
+- `sub-M1025_ses-0_scans.tsv`: scan list (the two EDF recordings; `acq_time` is `n/a`).
+- `ieeg/`: per acquisition (`acq-monopolar`, `acq-bipolar`): `*_ieeg.edf` recording, `*_ieeg.json` sidecar, `*_channels.tsv` and `*_channels.json` channel tables, and `*_events.tsv` event table. Also `sub-M1025_ses-0_space-Other_electrodes.tsv` and `sub-M1025_ses-0_space-Other_coordsystem.json` (coordinates `n/a`).
+
+`code/`:
+- `convert_osf_8yxde.py`: conversion entry point.
+- `bids_conversion_helpers.py` and `bids_io_helpers.py`: helper modules imported by the entry point.
+- `conversion_report.json` and `summary.json`: conversion summaries.
+- `README.md` and `PATHS.md`: usage notes and path placeholders.
+
+`sourcedata/osf/`:
+- `record.json`: OSF API record of project 8yxde.
+- `download_checksums.json`: download and checksum status of the source archives.
+- `beh/`: original behavioral event files (`sub-M1025_ses-0_task-EfrCourierOpenLoop_events.tsv` and `.json`).
 
 ## License and ethics
 
-License: `CC-BY-NC-4.0` (see `LICENSE`). The public OSF record (https://osf.io/8yxde/) lists CC BY-NC 4.0, matching `dataset_description.json`; the authors granted CC BY-NC 4.0 for this NEMAR release on 2026-11-30 and updated the OSF record accordingly.
+License: `CC-BY-NC-4.0` (see `LICENSE`), matching `dataset_description.json`. The authors granted CC BY-NC 4.0 for this release on 2026-11-30, and the OSF API project license relationship (`https://osf.io/8yxde/`, license ID `60bf992258510b0009a5a9a6`) specifies CC BY-NC 4.0.
 
 Ethics: De-identified intracranial EEG data collected under an experimental protocol approved by the Thomas Jefferson University Institutional Review Board (IRB #2023-2484), as reported in doi:10.64898/2026.08.06.743130.
