@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "iEEG session QC example: one stereo-EEG free-recall session with open-loop stimulation (sub-M1025, OSF 8yxde)",
-  "description": "An example intracranial EEG session from a single participant (sub-M1025, ses-0) performing a virtual-town delivery and free-recall task with open-loop electrical stimulation during encoding. The session was recorded with stereo-EEG at 1000 Hz for about 3199 s and is provided in both monopolar (199 contacts) and bipolar (175 pairs) montages, with events containing stimulation parameters. It was derived from the OSF project on automated session quality control for brain recordings, stimulation, and cognitive experiments.",
-  "methods_description": "Stereo-EEG was recorded with a Blackrock system at 1000 Hz for 3199 s during the EfrCourierOpenLoop task, a virtual-town delivery and free-recall paradigm with open-loop electrical stimulation at encoding. Data are provided in EDF format with monopolar (mastoid reference) and bipolar montages. EDF headers were anonymised and channel types were set to SEEG.",
+  "title": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments (single-session example) (osf:8yxde)",
+  "description": "A single-session example of intracranial EEG (stereo-EEG) data from one participant, provided to illustrate an automated quality-control reporting framework for brain recordings, electrical stimulation, and cognitive experiments. The session includes a virtual-town delivery and free recall task with open-loop electrical stimulation at encoding, recorded with a Blackrock system at 1000 Hz. Monopolar and bipolar EDF recordings are provided with events containing stimulation parameters.",
+  "methods_description": "Intracranial EEG recorded with a Blackrock system at 1000 Hz for 3199 s during the EfrCourierOpenLoop task (virtual-town delivery and free recall with open-loop electrical stimulation at encoding). Data comprise 199 monopolar contacts referenced to the mastoid and 175 bipolar pairs, stored as EDF with events including stimulation parameters. EDF headers were anonymised.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,9 +33,7 @@
       "term": "quality control"
     },
     {
-      "term": "Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+      "term": "memory"
     }
   ],
   "related_identifiers": [
@@ -67,9 +65,8 @@
     ".edf",
     ".json",
     ".md",
-    ".py",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4fc4838cdf3d9ee5c6c8d33f9a069c561094e9f6d08cb9a3418b198f84dcc9a4"
+  "source_hash": "bd99ed4b757f92da2489603a7a74e457e037856a5f0dfc8adce2ff582f9e2f46"
 }
