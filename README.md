@@ -1,4 +1,4 @@
-# iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments (single-session example)
+# iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments
 
 ## Overview
 

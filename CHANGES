@@ -1,22 +1,25 @@
-1.0.5 2026-12-20
+1.0.6	2026-12-20
+  - Aligned Name and README.md H1 verbatim to exact OSF source title (keeping single-session example scope in README Overview); truncated record timestamps in sourcedata/osf/record.json to year-only; bumped Version to 1.0.6.
+
+1.0.5	2026-12-20
   - Restored code/ and sourcedata/osf/ files in place; replaced cluster paths in code/ with <PATH_TO_DATA>, renamed worker-tagged helper modules to neutral names, and updated GeneratedBy to point to code/convert_osf_8yxde.py.
   - Set Name to the exact OSF source title with "(single-session example)" qualifier and matched README.md H1; added File layout section and official CC-BY-NC-4.0 LICENSE file; added species definition to participants.json.
   - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
 
-1.0.4 2026-12-20
+1.0.4	2026-12-20
   - Name restored to the OSF source title with a short single-session qualifier (external review feedback); README title matches Name; participant code kept out of the public title.
   - Removed legacy conversion scripts (code/) and GeneratedBy entry, and removed OSF record/checksum provenance dumps from sourcedata/. No data file changed.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-12-01
+1.0.3	2026-12-01
   - README: replaced the obsolete private-copy / no-licence section with the current OSF 8yxde record and CC-BY-NC-4.0 licence (authors' grant of 2026-11-30, already recorded at NEMAR support), and scoped the text to the exact example data converted here. No data file changed.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-30
+1.0.2	2026-11-30
   - License set to CC-BY-NC-4.0: the authors granted CC-BY-NC-4.0 for this NEMAR release on 2026-11-30 (reply to baristimunha@ucsd.edu and support@nemar.org) and updated the OSF record (osf.io/8yxde) to that licence (verified through the OSF API on 2026-11-30).
   - No data file changed.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
-1.0.1 2026-11-25
+1.0.1	2026-11-25
   - Pre-populated verified verbatim primary-paper EthicsApprovals (doi:10.64898/2026.08.06.743130) while awaiting author data-licence confirmation (deposit remains private).
 
