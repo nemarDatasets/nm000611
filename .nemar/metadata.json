@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments",
-  "description": "A single-session example intracranial EEG (stereo-EEG) dataset supporting an automated quality control framework for human intracranial electrophysiology. It contains one participant and two continuous SEEG recordings, monopolar and bipolar, acquired during an externalized free recall virtual-town delivery task with open-loop electrical stimulation at encoding. The data are provided in BIDS format with anonymized EDF headers and event files.",
-  "methods_description": "Continuous stereo-EEG was recorded on a Blackrock system at 1000 Hz for about 3199 s during the Externalized Free Recall Courier task, a virtual-town delivery and free recall paradigm with open-loop electrical stimulation at encoding. Two acquisitions are provided: monopolar (199 SEEG contacts, mastoid reference) and bipolar (175 pairs). EDF headers were anonymized, and signal data records are byte-identical to the source.",
+  "description": "A single-session example intracranial EEG dataset (one participant, one session) supporting an automated quality-control framework for human iEEG recordings, stimulation, and cognitive experiments. It contains two continuous stereo-EEG recordings, monopolar and bipolar, acquired at 1000 Hz during a free recall task (Externalized Free Recall Courier) with open-loop electrical stimulation at encoding. The data are converted to BIDS with anonymized EDF headers.",
+  "methods_description": "Stereo-EEG was recorded on a Blackrock system at 1000 Hz for about 3199 s during a virtual-town delivery and free recall task with open-loop electrical stimulation at encoding. The monopolar acquisition has 199 SEEG contacts with a mastoid reference, and the bipolar acquisition has 175 bipolar pairs. EDF headers were anonymized and the signal data records were kept byte-identical.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -66,9 +66,8 @@
     ".json",
     ".md",
     ".py",
-    ".pyc",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0b8e626d435775cf99b08a5ad8176c5f3a279068f5b736cb29c6ed109830efb5"
+  "source_hash": "fcfb76cf8d3ae5f506a59631881d9d51b067bf86718d4463d2f18d1749b2b8f2"
 }
