@@ -1,4 +1,5 @@
 1.0.7	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - code/: removed internal worker, lane, cluster and cross-dataset references from convert_osf_8yxde.py, bids_conversion_helpers.py, bids_io_helpers.py and PATHS.md; the converter reads the RUN environment variable, helper paths use the <PATH_TO_DATA> placeholder, and the OSF 8yxde handler's Name, License and Authors match dataset_description.json. Bipolar duration in conversion_report.json corrected to 3199 s.
   - README.md: File layout verified against every file on disk (adds sub-M1025/ses-0/sub-M1025_ses-0_scans.tsv, the exact code/ and sourcedata/osf/ files, and hidden config files), the electrodes filename corrected, and personal contact emails removed from historical CHANGES; License note clarifies OSF API license relationship CC BY-NC 4.0.
   - LICENSE regenerated as the official NEMAR CC-BY-NC-4.0 text; Version bumped to 1.0.7 in dataset_description.json.

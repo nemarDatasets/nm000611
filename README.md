@@ -1,5 +1,7 @@
 # iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Overview
 
 Source: https://osf.io/8yxde/ ("iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments"), file `Example_data_M1025_ses-0.zip`.
