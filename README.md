@@ -40,8 +40,6 @@ Top level:
 - `conversion_report.json` and `summary.json`: conversion summaries.
 - `README.md` and `PATHS.md`: usage notes and path placeholders.
 
-- `record.json`: OSF API record of project 8yxde.
-- `download_checksums.json`: download and checksum status of the source archives.
 - `beh/`: original behavioral event files (`sub-M1025_ses-0_task-EfrCourierOpenLoop_events.tsv` and `.json`).
 
 ## License and ethics
