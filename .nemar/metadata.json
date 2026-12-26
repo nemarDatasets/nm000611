@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments",
-  "description": "A single-session example intracranial EEG (stereo-EEG) dataset from one participant performing the Externalized Free Recall Courier task, a virtual-town delivery and free recall paradigm with open-loop electrical stimulation during encoding. It includes monopolar (199 contacts) and bipolar (175 pairs) recordings sampled at 1000 Hz. The data accompany an automated session quality control framework for brain recordings, stimulation, and cognitive experiments.",
-  "methods_description": "Continuous SEEG was recorded on a Blackrock system at 1000 Hz for about 3199 s. Monopolar recordings used a mastoid reference, and bipolar pairs were derived from them. Open-loop electrical stimulation was delivered during encoding in a free recall task. EDF headers were anonymized and the signal data records are byte-identical to the source.",
+  "description": "A single-session example intracranial EEG (stereo-EEG) dataset from one participant performing the Externalized Free Recall Courier task, a virtual-town delivery and free recall paradigm with open-loop electrical stimulation during encoding. It includes monopolar and bipolar recordings acquired at 1000 Hz and serves as an example for an automated quality control framework for iEEG sessions covering brain recordings, stimulation, and cognitive experiments.",
+  "methods_description": "Continuous SEEG was recorded on a Blackrock system at 1000 Hz for about 3199 s. The monopolar acquisition has 199 contacts referenced to the mastoid, and the bipolar acquisition has 175 bipolar pairs. EDF headers were anonymized, and the signal data records are byte-identical to the source.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e411edfdc03be807d3a26451f76a37b8a7b90e66d2e0f9efdccf804fc0142678"
+  "source_hash": "c48e1b024b8d325ec45af0e57109b22cb1754b55ee07fa4cdfd82f63e62e9fda"
 }
