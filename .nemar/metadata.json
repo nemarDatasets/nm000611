@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments",
-  "description": "A single-session example intracranial EEG dataset (one participant, one session) supporting an automated quality-control framework for human iEEG recordings, stimulation, and cognitive experiments. It contains two continuous stereo-EEG recordings, monopolar and bipolar, acquired at 1000 Hz during a free recall task (Externalized Free Recall Courier) with open-loop electrical stimulation at encoding. The data are converted to BIDS with anonymized EDF headers.",
-  "methods_description": "Stereo-EEG was recorded on a Blackrock system at 1000 Hz for about 3199 s during a virtual-town delivery and free recall task with open-loop electrical stimulation at encoding. The monopolar acquisition has 199 SEEG contacts with a mastoid reference, and the bipolar acquisition has 175 bipolar pairs. EDF headers were anonymized and the signal data records were kept byte-identical.",
+  "description": "A single-session example intracranial EEG dataset from one participant, supporting an automated quality-control framework for human intracranial electrophysiology. It contains two continuous stereo-EEG recordings, monopolar and bipolar, acquired during the Externalized Free Recall Courier task. The task combines virtual-town delivery and free recall with open-loop electrical stimulation at encoding. The dataset illustrates automated session reports covering brain recordings, stimulation, and cognitive experiments.",
+  "methods_description": "Continuous SEEG was recorded on a Blackrock system at 1000 Hz for about 3199 s. The monopolar acquisition has 199 contacts with a mastoid reference, and the bipolar acquisition has 175 bipolar pairs. The task was Externalized Free Recall Courier with open-loop electrical stimulation at encoding. EDF headers were anonymized, and the signal data records are byte-identical to the source.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,9 @@
       "term": "quality control"
     },
     {
-      "term": "memory"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -69,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fcfb76cf8d3ae5f506a59631881d9d51b067bf86718d4463d2f18d1749b2b8f2"
+  "source_hash": "845a4f462f8fea4d81b8f4e5a843ed1f560f5b8a7da00246e029371fa9ca1a97"
 }
