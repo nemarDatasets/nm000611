@@ -15,7 +15,6 @@ This release is a single-session example subset containing 1 participant (`sub-M
 - EDF headers were anonymized (`patient` field `X X X X`, `recording` field `Startdate X X X X`, start date `01.01.85`, start time `00.00.00` per the EDF+ anonymization convention; signal data records are byte-identical and SHA-256 verified).
 - `sub-M1025_ses-0_space-Other_electrodes.tsv` lists the 199 monopolar contacts with `n/a` coordinates (coordinates are not included in the source release).
 - Source `channels.json` sidecars were retained (defining `lead`, `lead1`, and `lead2`); channel types were updated from `MISC` to `SEEG` matching the source `ieeg.json` counts, and `EEGReference` was updated to `iEEGReference`.
-- Session `events.tsv` is provided for each acquisition, and original behavioral event files are retained in `sourcedata/osf/beh/`.
 
 ## File layout
 
@@ -41,7 +40,6 @@ Top level:
 - `conversion_report.json` and `summary.json`: conversion summaries.
 - `README.md` and `PATHS.md`: usage notes and path placeholders.
 
-`sourcedata/osf/`:
 - `record.json`: OSF API record of project 8yxde.
 - `download_checksums.json`: download and checksum status of the source archives.
 - `beh/`: original behavioral event files (`sub-M1025_ses-0_task-EfrCourierOpenLoop_events.tsv` and `.json`).
