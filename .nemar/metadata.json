@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments",
-  "description": "A single-session example intracranial EEG (stereo-EEG) dataset supporting an automated quality-control framework for human intracranial electrophysiology. It contains one participant recorded during an externalized free recall task (virtual-town delivery and free recall) with open-loop electrical stimulation at encoding. Two continuous 1000 Hz recordings are provided, one with monopolar and one with bipolar montage, for a combined duration of about 3199 s.",
-  "methods_description": "Continuous SEEG was recorded on a Blackrock system at 1000 Hz during the Externalized Free Recall Courier task with open-loop electrical stimulation at encoding. The monopolar recording has 199 contacts with a mastoid reference, and the bipolar recording has 175 pairs. EDF headers were anonymized while the signal data records were kept byte-identical, and the data were converted to BIDS iEEG.",
+  "description": "A single-session example intracranial EEG dataset from one participant, illustrating an automated quality control framework for brain recordings, electrical stimulation, and cognitive experiments. It contains two continuous stereo-EEG recordings (monopolar and bipolar montages) acquired at 1000 Hz during an externalized free recall task, Courier, with open-loop stimulation at encoding.",
+  "methods_description": "Stereo-EEG was recorded on a Blackrock system at 1000 Hz for about 3199 s during the EfrCourierOpenLoop task, a virtual-town delivery and free recall task with open-loop electrical stimulation at encoding. The monopolar recording has 199 SEEG contacts with a mastoid reference, and the bipolar recording has 175 bipolar pairs. EDF headers were anonymized and the signal data records were left byte-identical.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,7 @@
       "term": "quality control"
     },
     {
-      "term": "memory"
+      "term": "virtual navigation"
     }
   ],
   "related_identifiers": [
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b43d87c7c788d81f4e420a70e2d00474fa9ecb2c996a78078de41e91ef94da04"
+  "source_hash": "4d25ac6c213b45f28cebab1e01cb035e9bfd2d7dd394e9e13eb6795656fe8c3f"
 }
