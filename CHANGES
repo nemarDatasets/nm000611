@@ -1,7 +1,7 @@
 1.0.21	2026-12-26
 	- Aligned dataset Name to exact upstream OSF source title; note that code/ and GeneratedBy were restored in later revisions following 1.0.4 (no single-session qualifier) and cleaned orphaned file layout list in README.md.
 
-1.0.7	2026-12-20
+1.0.7	2026-12-26
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - code/: removed internal worker, lane, cluster and cross-dataset references from convert_osf_8yxde.py, bids_conversion_helpers.py, bids_io_helpers.py and PATHS.md; the converter reads the RUN environment variable, helper paths use the <PATH_TO_DATA> placeholder, and the OSF 8yxde handler's Name, License and Authors match dataset_description.json. Bipolar duration in conversion_report.json corrected to 3199 s.
   - LICENSE regenerated as the official NEMAR CC-BY-NC-4.0 text; Version bumped to 1.0.7 in dataset_description.json.
@@ -20,7 +20,7 @@
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
 1.0.2	2026-11-30
-  - License set to CC-BY-NC-4.0: the authors granted CC-BY-NC-4.0 for this NEMAR release on 2026-11-30 (written author confirmation) and updated the OSF record (osf.io/8yxde) to that licence (verified through the OSF API on 2026-11-30).
+  - License set to CC-BY-NC-4.0: the dataset creator granted CC-BY-NC-4.0 for this NEMAR release on 2026-11-30 (written author confirmation) and updated the OSF record (osf.io/8yxde) to that licence (verified through the OSF API on 2026-11-30).
   - No data file changed.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 

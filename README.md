@@ -47,6 +47,6 @@ This dataset contains intracranial EEG recordings from the `EfrCourierOpenLoop` 
 
 ## License and ethics
 
-License: `CC-BY-NC-4.0` (see `LICENSE`), matching `dataset_description.json`. The authors granted CC BY-NC 4.0 for this release on 2026-11-30, and the OSF API project license relationship (`https://osf.io/8yxde/`, license ID `60bf992258510b0009a5a9a6`) specifies CC BY-NC 4.0.
+License: `CC-BY-NC-4.0` (see `LICENSE`), matching `dataset_description.json`. The dataset creator granted CC BY-NC 4.0 for this release on 2026-11-30, and the OSF API project license relationship (`https://osf.io/8yxde/`, license ID `60bf992258510b0009a5a9a6`) specifies CC BY-NC 4.0.
 
 Ethics: De-identified intracranial EEG data collected under an experimental protocol approved by the Thomas Jefferson University Institutional Review Board (IRB #2023-2484), as reported in doi:10.64898/2026.08.06.743130.
