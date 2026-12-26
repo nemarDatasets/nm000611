@@ -41,6 +41,10 @@ Top level:
 - `README.md` and `PATHS.md`: usage notes and path placeholders.
 
 
+## Task and events summary
+
+This dataset contains intracranial EEG recordings from the `EfrCourierOpenLoop` task (`acq-monopolar` and `acq-bipolar` acquisitions for `sub-M1025/ses-0`). Event onsets, durations, and trial markers for task phases and experimental events are stored in `*_events.tsv`, with full protocol and stimulation details in the associated publication (`doi:10.64898/2026.08.06.743130`).
+
 ## License and ethics
 
 License: `CC-BY-NC-4.0` (see `LICENSE`), matching `dataset_description.json`. The authors granted CC BY-NC 4.0 for this release on 2026-11-30, and the OSF API project license relationship (`https://osf.io/8yxde/`, license ID `60bf992258510b0009a5a9a6`) specifies CC BY-NC 4.0.
