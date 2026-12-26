@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments",
-  "description": "A single-session example intracranial EEG (stereo-EEG) dataset supporting an automated quality-control framework for human intracranial electrophysiology. It contains one participant recorded during an externalized free recall virtual-town delivery task with open-loop electrical stimulation at encoding. Monopolar and bipolar SEEG recordings are provided in BIDS format.",
-  "methods_description": "Continuous SEEG was recorded on a Blackrock system at 1000 Hz for about 3199 s during the Externalized Free Recall Courier task with open-loop stimulation at encoding. Monopolar (199 contacts, mastoid reference) and bipolar (175 pairs) EDF recordings are provided, with EDF headers anonymized.",
+  "description": "A single-session example intracranial EEG (stereo-EEG) dataset supporting an automated quality-control framework for human intracranial electrophysiology. It contains one participant recorded during an externalized free recall task (virtual-town delivery and free recall) with open-loop electrical stimulation at encoding. Two continuous 1000 Hz recordings are provided, one with monopolar and one with bipolar montage, for a combined duration of about 3199 s.",
+  "methods_description": "Continuous SEEG was recorded on a Blackrock system at 1000 Hz during the Externalized Free Recall Courier task with open-loop electrical stimulation at encoding. The monopolar recording has 199 contacts with a mastoid reference, and the bipolar recording has 175 pairs. EDF headers were anonymized while the signal data records were kept byte-identical, and the data were converted to BIDS iEEG.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,7 +18,7 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "stereo-EEG"
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "ddefbfd4a1adb44eec20ceb9edc41bdd4062a763fc06522c89a88d23dc26e551"
+  "source_hash": "b43d87c7c788d81f4e420a70e2d00474fa9ecb2c996a78078de41e91ef94da04"
 }
