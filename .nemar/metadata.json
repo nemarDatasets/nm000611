@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments",
-  "description": "A single-session example intracranial EEG dataset from one participant, illustrating an automated quality control framework for brain recordings, electrical stimulation, and cognitive experiments. It contains two continuous stereo-EEG recordings (monopolar and bipolar montages) acquired at 1000 Hz during an externalized free recall task, Courier, with open-loop stimulation at encoding.",
-  "methods_description": "Stereo-EEG was recorded on a Blackrock system at 1000 Hz for about 3199 s during the EfrCourierOpenLoop task, a virtual-town delivery and free recall task with open-loop electrical stimulation at encoding. The monopolar recording has 199 SEEG contacts with a mastoid reference, and the bipolar recording has 175 bipolar pairs. EDF headers were anonymized and the signal data records were left byte-identical.",
+  "description": "A single-session example intracranial EEG (stereo-EEG) dataset accompanying an automated session quality-control framework for human intracranial electrophysiology. It contains one participant and two continuous SEEG recordings (monopolar and bipolar) acquired during an externalized free recall virtual-town delivery task with open-loop electrical stimulation at encoding. The data are intended to illustrate automated reporting on brain recordings, stimulation, and cognitive experiments.",
+  "methods_description": "Continuous SEEG was recorded on a Blackrock system at 1000 Hz for about 3199 s during the Externalized Free Recall Courier task with open-loop electrical stimulation at encoding. The monopolar recording has 199 contacts referenced to the mastoid, and the bipolar recording has 175 pairs. EDF headers were anonymized, and the signal data records are byte-identical to the source.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,7 @@
       "term": "quality control"
     },
     {
-      "term": "virtual navigation"
+      "term": "spatial navigation"
     }
   ],
   "related_identifiers": [
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4d25ac6c213b45f28cebab1e01cb035e9bfd2d7dd394e9e13eb6795656fe8c3f"
+  "source_hash": "28831e12b6c727dd3fb3be09680262433e0627afa849eba97fe91f702dc460c6"
 }
