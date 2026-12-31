@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments",
-  "description": "A single-session example intracranial EEG (stereo-EEG) dataset from one participant performing the Externalized Free Recall Courier task, a virtual-town delivery and free recall paradigm with open-loop electrical stimulation during encoding. It includes monopolar and bipolar recordings acquired at 1000 Hz and serves as an example for an automated quality control framework for iEEG sessions covering brain recordings, stimulation, and cognitive experiments.",
-  "methods_description": "Continuous SEEG was recorded on a Blackrock system at 1000 Hz for about 3199 s. The monopolar acquisition has 199 contacts referenced to the mastoid, and the bipolar acquisition has 175 bipolar pairs. EDF headers were anonymized, and the signal data records are byte-identical to the source.",
+  "pipeline_stage": "enriched",
+  "title": "iEEG Session Quality Control: example session with stereo-EEG of one patient during a courier free-recall task with open-loop stimulation",
+  "description": "An example session of stereo-EEG recorded from one patient performing the Courier externalized free-recall task, a virtual-town delivery and recall paradigm with open-loop electrical stimulation during encoding. It contains two continuous 1000 Hz recordings of about 3199 s, one monopolar (199 contacts) and one bipolar (175 pairs), acquired on a Blackrock system. The data accompany an automated quality-control framework for intracranial electrophysiology sessions covering brain recordings, stimulation and cognitive experiments.",
+  "methods_description": "Continuous stereo-EEG was recorded on a Blackrock system at 1000 Hz with a mastoid reference during the EfrCourierOpenLoop task, which includes open-loop electrical stimulation at encoding. The original files were converted to BIDS iEEG, with EDF headers anonymized and signal data records kept byte-identical.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,10 +18,10 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "stereo-EEG"
     },
     {
-      "term": "stereo-EEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "free recall"
@@ -33,7 +33,9 @@
       "term": "quality control"
     },
     {
-      "term": "memory"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -69,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c48e1b024b8d325ec45af0e57109b22cb1754b55ee07fa4cdfd82f63e62e9fda"
+  "source_hash": "7d7a6370d113f9ef654586fabb607578d1b998a887a126b4365a3201fc73233b"
 }
