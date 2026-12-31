@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "iEEG Session Quality Control: example session with stereo-EEG of one patient during a courier free-recall task with open-loop stimulation",
-  "description": "An example session of stereo-EEG recorded from one patient performing the Courier externalized free-recall task, a virtual-town delivery and recall paradigm with open-loop electrical stimulation during encoding. It contains two continuous 1000 Hz recordings of about 3199 s, one monopolar (199 contacts) and one bipolar (175 pairs), acquired on a Blackrock system. The data accompany an automated quality-control framework for intracranial electrophysiology sessions covering brain recordings, stimulation and cognitive experiments.",
-  "methods_description": "Continuous stereo-EEG was recorded on a Blackrock system at 1000 Hz with a mastoid reference during the EfrCourierOpenLoop task, which includes open-loop electrical stimulation at encoding. The original files were converted to BIDS iEEG, with EDF headers anonymized and signal data records kept byte-identical.",
+  "description": "A single-session example stereo-EEG (SEEG) dataset from one patient performing a virtual-town courier free-recall task with open-loop electrical stimulation during encoding. It includes monopolar (199 contacts) and bipolar (175 pairs) continuous recordings acquired at 1000 Hz over about 3199 s. The data illustrate an automated quality-control framework for intracranial electrophysiology sessions covering brain recordings, stimulation, and cognitive experiments.",
+  "methods_description": "Continuous SEEG was recorded on a Blackrock system at 1000 Hz with a mastoid reference during the Externalized Free Recall Courier task, which has virtual-town delivery and free recall phases with open-loop electrical stimulation at encoding. Data were converted to BIDS iEEG with EDF headers anonymized and signal data records byte-identical to the source.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,9 +33,9 @@
       "term": "quality control"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Memory",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7d7a6370d113f9ef654586fabb607578d1b998a887a126b4365a3201fc73233b"
+  "source_hash": "922d02e707815de425e89f9b85c262a7f4a7a7301cc32c7942bc204929c5cf75"
 }
