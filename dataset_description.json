@@ -1,5 +1,5 @@
 {
-  "Name": "iEEG Session Quality Control: Automated Reports for Brain Recordings, Stimulation, and Cognitive Experiments",
+  "Name": "iEEG Session Quality Control: example session with stereo-EEG of one patient during a courier free-recall task with open-loop stimulation",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
@@ -25,7 +25,7 @@
     "free recall",
     "electrical stimulation"
   ],
-  "Version": "1.0.21",
+  "Version": "1.0.22",
   "GeneratedBy": [
     {
       "Name": "code/convert_osf_8yxde.py",

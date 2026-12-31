@@ -1,3 +1,6 @@
+1.0.22	2026-12-30
+	- Name and README title now describe the recordings. The full title of the source stays in the README under Overview. No recording, channel or event file changed.
+
 1.0.21	2026-12-26
 	- Aligned dataset Name to exact upstream OSF source title; note that code/ and GeneratedBy were restored in later revisions following 1.0.4 (no single-session qualifier) and cleaned orphaned file layout list in README.md.
 
