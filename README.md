@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000611-blue)](https://doi.org/10.82901/nemar.nm000611)
+
 # iEEG Session Quality Control: example session with stereo-EEG of one patient during a courier free-recall task with open-loop stimulation
 
 The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
