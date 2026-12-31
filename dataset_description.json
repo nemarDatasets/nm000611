@@ -31,5 +31,6 @@
       "Name": "code/convert_osf_8yxde.py",
       "Description": "BIDS iEEG conversion of the OSF 8yxde example session (EDF headers anonymized, data records byte-identical)."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000611"
 }
